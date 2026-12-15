@@ -1,14 +1,18 @@
 import csv
 import json
 
-# lire le CSV et convertir chaque ligne en dictionnaire
-with open('input.csv', mode='r', newline='', encoding='utf-8') as csvfile:
-    data = list(csv.DictReader(csvfile))
+json_file = open('output.json', mode='w', encoding='utf-8')
+data_file = open('name.basics.tsv', mode='r', newline='', encoding='utf-8')
+
+with data_file:
+    data = list(csv.DictReader(data_file))
 
 # écrire le résultat en JSON
-with open('output.json', mode='w', encoding='utf-8') as jsonfile:
-    json.dump(data, jsonfile, indent=4)
+with json_file:
+    json.dump(data, json_file, indent=4)
 
+json_file.close()
+data_file.close() 
 """
 import pandas as pd
 
