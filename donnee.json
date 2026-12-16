@@ -32,7 +32,12 @@
       "Distributor": "Buena Vista Pictures Distribution",
       "Original game publisher": "Nintendo",
       "jeu": "Super Mario",
-      "jeux_associes": []
+      "jeux_associes": [],
+      "Genres": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ]
     },
     {
       "Title": "Double Dragon",
@@ -173,6 +178,11 @@
           "Genres": "Action,Sports",
           "jeu": "Double Dragon"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
       ]
     },
     {
@@ -300,6 +310,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Street Fighter"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
       ]
     },
     {
@@ -371,6 +386,11 @@
           "Genres": "Action",
           "jeu": "Mortal Kombat"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -442,6 +462,10 @@
           "Genres": "Action",
           "jeu": "Mortal Kombat"
         }
+      ],
+      "Genres": [
+        "Comedy",
+        "Talk-Show"
       ]
     },
     {
@@ -569,6 +593,11 @@
           "Genres": "Action,Simulation",
           "jeu": "Wing Commander"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
       ]
     },
     {
@@ -1060,6 +1089,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Tomb Raider"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -1313,6 +1347,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -1847,6 +1886,11 @@
           "Genres": "Action",
           "jeu": "House of the Dead"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Horror"
       ]
     },
     {
@@ -2100,6 +2144,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -2227,6 +2276,9 @@
           "Genres": "Action,Adventure",
           "jeu": "Alone in the Dark"
         }
+      ],
+      "Genres": [
+        "Drama"
       ]
     },
     {
@@ -4748,6 +4800,9 @@
           "Genres": "Adventure,RPG,Strategy",
           "jeu": "Doom"
         }
+      ],
+      "Genres": [
+        "Short"
       ]
     },
     {
@@ -4847,6 +4902,11 @@
           "Genres": "Action",
           "jeu": "BloodRayne"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -4918,6 +4978,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Silent Hill"
         }
+      ],
+      "Genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
       ]
     },
     {
@@ -5003,6 +5068,11 @@
           "Genres": "Action",
           "jeu": "Dead or Alive"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Mystery"
       ]
     },
     {
@@ -5256,6 +5326,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -5439,6 +5514,11 @@
           "Genres": "Adventure,Casual,Indie,Simulation",
           "jeu": "Postal"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Crime",
+        "Horror"
       ]
     },
     {
@@ -5608,6 +5688,11 @@
           "Genres": "Action,Indie,Free To Play",
           "jeu": "Hitman"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Comedy",
+        "Crime"
       ]
     },
     {
@@ -5665,6 +5750,11 @@
           "Genres": "Action,RPG",
           "jeu": "Dungeon Siege"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -5806,6 +5896,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Far Cry"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
       ]
     },
     {
@@ -5863,6 +5958,11 @@
           "Genres": "Action",
           "jeu": "Max Payne"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Crime",
+        "Drama"
       ]
     },
     {
@@ -5990,6 +6090,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Street Fighter"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Crime",
+        "Fantasy"
       ]
     },
     {
@@ -6047,6 +6152,9 @@
           "Genres": "Action",
           "jeu": "Tekken"
         }
+      ],
+      "Genres": [
+        "Drama"
       ]
     },
     {
@@ -6160,6 +6268,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Prince of Persia"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -6413,6 +6526,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -6666,6 +6784,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -6737,6 +6860,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Silent Hill"
         }
+      ],
+      "Genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
       ]
     },
     {
@@ -6850,6 +6978,9 @@
           "Genres": "Action,Adventure,Racing,Sports,Strategy",
           "jeu": "Need for Speed"
         }
+      ],
+      "Genres": [
+        "Documentary"
       ]
     },
     {
@@ -7019,6 +7150,11 @@
           "Genres": "Action,Indie,Free To Play",
           "jeu": "Hitman"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Crime"
       ]
     },
     {
@@ -7062,6 +7198,11 @@
           "Genres": "Action,Adventure,Casual,Indie",
           "jeu": "Warcraft"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -7385,6 +7526,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Assassin's Creed"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
       ]
     },
     {
@@ -7638,6 +7784,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -8129,6 +8280,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Tomb Raider"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -9222,6 +9378,10 @@
           "Genres": "Action,Indie",
           "jeu": "Rampage"
         }
+      ],
+      "Genres": [
+        "Adventure",
+        "Romance"
       ]
     },
     {
@@ -9236,7 +9396,12 @@
       "Distributor": "Saban Films",
       "Original game publisher": "Madfinger Games",
       "jeu": "Dead Trigger",
-      "jeux_associes": []
+      "jeux_associes": [],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ]
     },
     {
       "Title": "Pokémon Detective Pikachu",
@@ -9250,7 +9415,10 @@
       "Distributor": "Warner Bros. Pictures",
       "Original game publisher": "Nintendo, The Pokémon Company",
       "jeu": "Pokémon",
-      "jeux_associes": []
+      "jeux_associes": [],
+      "Genres": [
+        "Comedy"
+      ]
     },
     {
       "Title": "Sonic the Hedgehog",
@@ -9755,6 +9923,11 @@
           "Genres": "Action,Casual,Strategy",
           "jeu": "Sonic"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Animation"
       ]
     },
     {
@@ -9896,6 +10069,10 @@
           "Genres": "Adventure,RPG",
           "jeu": "Monster Hunter"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Fantasy"
       ]
     },
     {
@@ -9967,6 +10144,11 @@
           "Genres": "Action",
           "jeu": "Mortal Kombat"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
       ]
     },
     {
@@ -9996,7 +10178,8 @@
           "Genres": "Casual,RPG,Simulation,Strategy",
           "jeu": "Werewolves Within"
         }
-      ]
+      ],
+      "Genres": []
     },
     {
       "Title": "Resident Evil: Welcome to Raccoon City",
@@ -10249,6 +10432,10 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Comedy",
+        "Talk-Show"
       ]
     },
     {
@@ -10488,6 +10675,9 @@
           "Genres": "Action,Adventure,Casual,Indie,RPG,Simulation,Strategy",
           "jeu": "Uncharted"
         }
+      ],
+      "Genres": [
+        "Horror"
       ]
     },
     {
@@ -10993,6 +11183,11 @@
           "Genres": "Action,Casual,Strategy",
           "jeu": "Sonic"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Family"
       ]
     },
     {
@@ -11148,6 +11343,10 @@
           "Genres": "Indie,Simulation",
           "jeu": "Five Nights at Freddy's"
         }
+      ],
+      "Genres": [
+        "Animation",
+        "Horror"
       ]
     },
     {
@@ -11289,6 +11488,9 @@
           "Genres": "Action,RPG",
           "jeu": "Borderlands"
         }
+      ],
+      "Genres": [
+        "Short"
       ]
     },
     {
@@ -11794,6 +11996,11 @@
           "Genres": "Action,Casual,Strategy",
           "jeu": "Sonic"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Family"
       ]
     },
     {
@@ -11879,6 +12086,11 @@
           "Genres": "Action,Adventure,RPG",
           "jeu": "Minecraft"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
       ]
     },
     {
@@ -11908,6 +12120,9 @@
           "Genres": "Adventure",
           "jeu": "Until Dawn"
         }
+      ],
+      "Genres": [
+        "Short"
       ]
     },
     {
@@ -12063,6 +12278,11 @@
           "Genres": "Indie,Simulation",
           "jeu": "Five Nights at Freddy's"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
       ]
     },
     {
@@ -12134,6 +12354,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Silent Hill"
         }
+      ],
+      "Genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
       ]
     },
     {
@@ -12163,6 +12388,10 @@
           "Genres": "Adventure,Indie,Simulation",
           "jeu": "Iron Lung"
         }
+      ],
+      "Genres": [
+        "Sci-Fi",
+        "Short"
       ]
     },
     {
@@ -12234,6 +12463,10 @@
           "Genres": "Action",
           "jeu": "Mortal Kombat"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Fantasy"
       ]
     },
     {
@@ -12487,6 +12720,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Resident Evil"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -12614,6 +12852,11 @@
           "Genres": "Action,Adventure",
           "jeu": "Street Fighter"
         }
+      ],
+      "Genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
       ]
     }
   ],
