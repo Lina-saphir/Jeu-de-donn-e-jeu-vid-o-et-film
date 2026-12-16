@@ -1,4 +1,25 @@
-[
+
+{"metadata" : { "sources" : ["https://www.kaggle.com/datasets/fronkongames/steam-games-dataset -> infos sur les jeux",
+
+"https://www.kaggle.com/datasets/ashirwadsangwan/imdb-dataset -> infos sur les films ",
+
+"https://en.wikipedia.org/w/index.php?title=List_of_films_based_on_video_games&action=edit&oldid=844643669 -> liste et infos sur les adaptations"],
+
+"GitHub" : "https://github.com/Kaggle/kagglehub",
+
+"parameters" : ["Title:  Film Title",
+        "Director: Directors of the movie",
+        "Release date: yyyy-mm-dd",
+        "Budget: $42–48 million",
+        "Worldwide box office: $20,929,518",
+        "Rotten Tomatoes: 26% (46 reviews)",
+        "Metacritic: score/100",
+        "CinemaScore: B+",
+        "Distributor: Buena Vista Pictures Distribution",
+        "Original game publisher: Nintendo"]
+
+},
+"data" : [
     {
         "Title": "Super Mario Bros.",
         "Director": "Rocky Morton, Annabel Jankel",
@@ -660,3 +681,4 @@
         "Original game publisher": "Capcom"
     }
 ]
+}
