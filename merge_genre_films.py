@@ -7,8 +7,6 @@ FICHIER_JSON = "donnee.json"
 with open(FICHIER_CSV, newline="", encoding="utf-8") as f:
     lecteur = csv.DictReader(f)
     champs_requis = {"primaryTitle", "genres"}
-    if lecteur.fieldnames is None or not champs_requis.issubset(lecteur.fieldnames):
-        raise ValueError(f"Colonnes requises absentes dans {FICHIER_CSV}")
 
     genres_par_titre = {}
     for ligne in lecteur:
@@ -32,6 +30,4 @@ for film in donnees["data"]:
 with open(FICHIER_JSON, "w", encoding="utf-8") as f:
     json.dump(donnees, f, ensure_ascii=False, indent=2)
 
-print(f"{len(donnees['data']) - len(films_sans_genre)} films enrichis avec leurs genres.")
-if films_sans_genre:
-    print("Titres absents du CSV :", films_sans_genre)
+

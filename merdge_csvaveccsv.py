@@ -6,10 +6,7 @@ dfcsv = pd.read_csv("title.basics.tsv", sep="\t", usecols=["tconst", "primaryTit
 with open("donnee.json", encoding="utf-8") as f:
     donnees = json.load(f)
 
-films_par_titre = (
-    dfcsv.drop_duplicates(subset="primaryTitle")
-    .set_index("primaryTitle")
-)
+films_par_titre = (dfcsv.drop_duplicates(subset="primaryTitle").set_index("primaryTitle"))
 
 with open("nouveaudatapluscourt.csv", "w", newline="", encoding="utf-8") as f:
     writer = csv.writer(f, lineterminator="\n")
