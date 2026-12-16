@@ -1,11 +1,8 @@
 import json
-import os
 import pandas as pd
 
 FICHIER_STEAM = "games.csv"            # le gros fichier Steam (chemin donné par kagglehub)
-FICHIER_FILTRE = "jeux_filtres.json"   # petit fichier créé à l'étape 1
 FICHIER_DONNEES = "donnee.json"        # ton fichier de films
-FICHIER_FINAL = "donnee_finale.json"
 
 # on ne garde que ces colonnes du gros fichier (le reste, ex: "About the game", est lourd et inutile)
 COLONNES = ["AppID", "Name", "Release date", "Estimated owners", "Price",
@@ -26,8 +23,13 @@ def minuscule(texte):
     return str(texte).lower().replace("’", "'")
 
 
-# ETAPE 1 : filtrer le gros fichier (une seule fois, le résultat est gardé dans FICHIER_FILTRE)
-if not os.path.exists(FICHIER_FILTRE):
+with open(FICHIER_DONNEES, encoding="utf-8") as f:
+    donnees = json.load(f)
+
+# ETAPE 1 : les jeux sont conservés directement dans donnee.json après le premier filtrage
+if "jeux" in donnees:
+    jeux = donnees["jeux"]
+else:
     morceaux = []
     # on lit le fichier par paquets de 20000 lignes au lieu de tout charger d'un coup
     for paquet in pd.read_csv(FICHIER_STEAM, usecols=COLONNES, chunksize=20000):
@@ -43,16 +45,15 @@ if not os.path.exists(FICHIER_FILTRE):
             if minuscule(jeu) in minuscule(j["Name"]):
                 j["jeu"] = jeu
                 break
-    with open(FICHIER_FILTRE, "w", encoding="utf-8") as f:
-        json.dump(jeux, f, ensure_ascii=False, indent=2)
-    print(len(jeux), "jeux gardés dans", FICHIER_FILTRE)
+    donnees["jeux"] = jeux
+    print(len(jeux), "jeux enregistrés dans", FICHIER_DONNEES)
 
 
-# ETAPE 2 : fusionner avec donnee.json
-with open(FICHIER_DONNEES, encoding="utf-8") as f:
-    donnees = json.load(f)
-with open(FICHIER_FILTRE, encoding="utf-8") as f:
-    jeux = json.load(f)
+# ETAPE 2 : relier les films aux jeux enregistrés dans donnee.json
+jeux_par_franchise = {}
+for jeu in jeux:
+    if "jeu" in jeu:
+        jeux_par_franchise.setdefault(jeu["jeu"], []).append(jeu)
 
 for film in donnees["data"]:
     film["jeu"] = None
@@ -60,10 +61,11 @@ for film in donnees["data"]:
         if minuscule(jeu) in minuscule(film["Title"]):
             film["jeu"] = jeu
             break
+    film["jeux_associes"] = jeux_par_franchise.get(film["jeu"], [])
 
 donnees["jeux"] = jeux  # chaque jeu a un champ "jeu" qui permet de le relier aux films
 
-with open(FICHIER_FINAL, "w", encoding="utf-8") as f:
+with open(FICHIER_DONNEES, "w", encoding="utf-8") as f:
     json.dump(donnees, f, ensure_ascii=False, indent=2)
 
 # petit bilan
